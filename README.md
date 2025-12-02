@@ -1,3 +1,5 @@
+![](https://media.licdn.com/dms/image/v2/D5616AQF-VjisDfK98g/profile-displaybackgroundimage-shrink_350_1400/B56ZreH_0FL8AY-/0/1764663230397?e=1766016000&v=beta&t=jb8d1OvhuBXp1llb6K27S9SY8-sDT9FYyEROCpg6gvo)
+
 # 👋 Hi, I’m Sebastian  
 ### Senior Frontend Systems Architect • Design Systems • TypeScript Monorepos • DX Engineering
 
